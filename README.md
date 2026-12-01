@@ -1,5 +1,7 @@
 # Career Match
 
+> Teammate guide (setup, architecture, configuration, troubleshooting): [docs/PROJECT_GUIDE.md](docs/PROJECT_GUIDE.md). Config template: [.env.example](.env.example) (copy to `.env.local`).
+
 A local job-search and resume-matching workspace for India. It supports role preferences, PDF/DOCX text extraction, Google Jobs discovery through SerpAPI, transparent keyword-overlap estimates, source caveats, and a session-only shortlist tracker.
 
 ## Requirements

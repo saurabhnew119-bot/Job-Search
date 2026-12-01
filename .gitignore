@@ -19,3 +19,4 @@ playwright/.cache/
 sessions/
 .DS_Store
 Thumbs.db
+!.env.example
